@@ -1,0 +1,25 @@
+d1 $ sound "bd ~ bd ~"1
+
+d2 $ sound "sn ~ ~ sn"
+
+d3 $ sound "hh*8" # gain "0.7"
+
+d4 $ sound "cpu:1"
+
+d5 $ sound "hi lo [hi hi] lo"
+
+d6 $ n "0 1 [5 5 5] 4" # sound "drum"
+
+d7 $ sound "hi lo!3"
+
+d8 $ n "[0 1, 2 3 4]" # sound "alphabet"
+
+drawLine $ "[x [a c b]/2 x x, a x [c d]]"
+
+d9 $ sound "clap(3,8)"
+
+d10 $ n "0 1 0 [2 4] 2 4 1*2 3" # s "cpu" # vowel "a o e"
+
+d11 $ sound "numbers:1 numbers:2 numbers:3 numbers:4" # pan "0 0.5 1"
+
+d12 $ sound "kurt:4(3,8)" # shape "0 0.98" # gain "0.7" # speed "0.2"

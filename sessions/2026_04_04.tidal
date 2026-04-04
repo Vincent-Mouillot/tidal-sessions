@@ -1,0 +1,31 @@
+-- kick
+d1 $ sound "bd*4"
+
+-- snare / clap
+d2 $ sound "~ cp ~ cp"
+
+-- hihat
+d3 $ sound "hh*8" # gain "0.7"
+
+-- acid bass (ligne de basse avec filtre)
+d4 $ sound "bass1*8"
+  # n (run 8)
+  # cutoff (range 200 800 saw)
+  # resonance "0.1"
+  # gain "0.9"
+
+-- glitch / perc
+d5 $ every 3 (fast 2) $ sound "cpu ~ cpu2 ~"
+  # gain "0.8"
+
+d6 $ sound "bass2*4" # distort "0 0.2 0.8 0.5"
+
+d7 $ sound "bottle*8"
+# crush "5"
+# room "0.8"
+# size "0.9"
+
+d8 $ sound "space*10"
+# n (run 11)
+# cutoff (range 100 5000 rand)
+# resonance "0.1"
